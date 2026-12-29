@@ -16,9 +16,9 @@ To make this possible, the board is double-sided: the back mirrors the front. So
 Tetris jumpers can come in different shapes to fit any group of contacts.
 
 There are also power rails along each edge of the board (like on a classic breadboard).
-You can connect the required points to power and ground through wires on the back side of the board so you do not spoil the front side. On the front side, you can mark the corresponding points with red (power) or white (ground) flags. The flag is just a single-pin colored DIP header.
+You can connect the required points to power and ground through wires on the back side of the board so you do not spoil the front side. On the front side, you can mark the corresponding points with red (power) or white (ground) flags. The flag is just a single-pin colored header.
 
-In my particular implementation, the board is made from standard DIP 2×20 female pin headers. Each socket hole is sized for leads about 0.6 mm in diameter. To make thin resistor and capacitor leads fit, I had to solder single-pin headers onto the leads of each of the corresponding components.
+In my particular implementation, the board is made from standard 2×20 female pin headers. Each socket hole is sized for leads about 0.6 mm in diameter. To make thin resistor and capacitor leads fit, I had to solder single-pin headers onto the leads of each of the corresponding components.
 
 <img src="images/components.png" width="30%">
 
