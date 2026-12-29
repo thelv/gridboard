@@ -5,9 +5,9 @@ So you can place all the components in any arrangement you draw on paper or want
 
 ![Gridboard overview](images/overview.png)
 
-After placing the components and jumper wires, they are still electrically isolated from each other since all contact points on the board are independent and you can't put two component leads or jumper wires in one socket hole. And all that remains to do is to connect the required adjacent points on the board to each other, forming electrically connected groups.
+After you place the components and jumper wires, they are still electrically isolated from each other since all contact points on the board are independent and you can't put two component leads or jumper wires in one socket hole. And all that remains to do is to connect the required adjacent points on the board to each other, forming electrically connected groups.
 
-To make this possible, the board is mirrored from top to bottom. So on the bottom side you have the same contact points, each soldered to the corresponding point on the front side. And you should connect the required adjacent points to each other by inserting a *tetris jumper* into them from the back side.
+To make this possible, the board is double-sided: the back mirrors the front. So on the bottom side you have the same contact points, each soldered to the corresponding point on the front side. And you should connect the required adjacent points to each other by inserting a *tetris jumper* into them from the back side.
 
 <img src="images/sockets_and_tetris_jumpers.png" width="75%">
 
