@@ -1,10 +1,9 @@
 Gridboard is an alternative to classic solderless breadboards.
 
 The main feature of a gridboard is that all contact points are independent by default.
-
 So you can place all the components in any arrangement you draw on paper or want to use on a PCB. Any 2D layout is possible.
 
-[photos or the board with components from top, bottom and from topside]
+![Gridboard overview](images/overview.jpg)
 
 After placing the components and jumper wires, they are still electrically isolated from each other since all contact points on the board are independent and you can't put two component leads or jumper wires in one socket hole. And all that remains to do is to connect the required adjacent points on the board to each other, forming electrically connected groups.
 
