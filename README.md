@@ -19,3 +19,5 @@ You can connect the required points to power and ground through wires on the bac
 In my particular implementation, the board is made from standard DIP 2×20 female pin headers. Each socket hole is sized for leads about 0.6 mm in diameter. To make thin resistor and capacitor leads fit, I had to solder single-pin headers onto the leads of each of the corresponding components.
 
 <img src="images/components.png" width="30%">
+
+![Gridboard overview](images/overview_vert.png)
