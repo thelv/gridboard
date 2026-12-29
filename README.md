@@ -13,7 +13,7 @@ To make this possible, the board is double-sided: the back mirrors the front. So
 
 <img src="images/sockets_and_tetris_jumpers.png" width="75%">
 
-Tetris jumpers can come in different shapes to fit any group of contacts.
+Tetris jumpers can come in different shapes to fit any required group of contacts.
 
 There are also power rails along each edge of the board (like on a classic breadboard).
 You can connect the required points to power and ground through wires on the back side of the board so you do not spoil the front side. On the front side, you can mark the corresponding points with red (power) or white (ground) flags. The flag is just a single-pin colored header.
