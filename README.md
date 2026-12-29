@@ -10,6 +10,7 @@ After placing the components and jumper wires, they are still electrically isola
 To make this possible, the board is mirrored from top to bottom. So on the bottom side you have the same contact points, each soldered to the corresponding point on the front side. And you should connect the required adjacent points to each other by inserting a *tetris jumper* into them from the back side.
 
 ![Gridboard overview](images/sockets_and_tetris_jumpers.png)
+<img src="images/sockets_and_tetris_jumpers.png" width="60%">
 
 Tetris jumpers can come in different shapes to fit any group of contacts.
 
